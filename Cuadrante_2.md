@@ -133,6 +133,11 @@
 ![66](https://user-images.githubusercontent.com/89415701/130510675-a1f463bf-d51b-4d62-87fa-b5af3860053b.PNG)
 
 
+## Requisitos No funcionales
+
+
+
+
 # Prototipo
 > Prototipo sucio de la solución https://marvelapp.com/prototype/5db37ei/screen/81441966
 
