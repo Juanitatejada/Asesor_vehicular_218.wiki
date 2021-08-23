@@ -135,8 +135,8 @@
 
 ## Requisitos No funcionales
 
-![111](https://user-images.githubusercontent.com/89415701/130511622-1238f4d9-f955-4809-bffb-097f6b8ac132.PNG)
 ![1111](https://user-images.githubusercontent.com/89415701/130511626-541f98f9-b004-4afe-89d3-cc7bee2f4d76.PNG)
+![111](https://user-images.githubusercontent.com/89415701/130511622-1238f4d9-f955-4809-bffb-097f6b8ac132.PNG)
 
 
 # Prototipo
