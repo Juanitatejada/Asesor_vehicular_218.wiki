@@ -128,8 +128,28 @@
 # Requisitos
    ##   Requisitos Funcionales
 
-
 ![44](https://user-images.githubusercontent.com/89415701/130510670-7f6698ca-1dcf-41ee-ab66-553282ae9e50.PNG)
 ![55](https://user-images.githubusercontent.com/89415701/130510672-43f006c1-b4ce-4a81-a6d3-c81a7e70bc75.PNG)
 ![66](https://user-images.githubusercontent.com/89415701/130510675-a1f463bf-d51b-4d62-87fa-b5af3860053b.PNG)
 ![77](https://user-images.githubusercontent.com/89415701/130510677-a9a3213a-1c8e-4f50-9d9b-34dc09541684.PNG)
+
+# Prototipo
+> Prototipo sucio de la solución https://marvelapp.com/prototype/5db37ei/screen/81441966
+
+# Cibergrafía
+
+> Adarve Arboleda, C (12 de diciembre de 2020). Medellín registra 45 víctimas fatales menos por incidentes de tránsito durante 2020. Recuperado el 21 de marzo de 2021 en https://www.medellin.gov.co/irj/portal/medellin?NavigationTarget=contenido/8688-Medell%C3%ADn-registra-45-v%C3%ADctimas-fatales-menos-por-incidentes-de-tr%C3%A1nsito-durante-2020
+
+> Anónimo, (16 de marzo de 2021). Más de mil muertes por accidentes de tránsito en Colombia; solo en los dos primeros meses del año. Recuperado el 1 de mayo de 2021 en https://tubarco.news/tubarco-noticias-colombia/mas-de-mil-muertes-por-accidentes-de-transito-en-colombia-solo-en-los-dos-primeros-meses-del-ano/#:~:text=Mientras%20que%20al%207%20de,en%20sus%20cifras%20m%C3%A1s%20recientes.
+
+> Ramos Penabad, L (14 de abril de 2018). Todo lo que debes saber para tener un motor diésel eterno. Recuperado el 6 de mayo de 2021 en https://noticias.coches.com/consejos/todo-lo-que-debes-saber-para-tener-un-motor-diesel-eterno/168844
+
+> Anónimo, (“S.F”). Seguridad Vial - Accidentes de Tránsito. Recuperado el 6 de mayo de 2021 en https://www.mintransporte.gov.co/preguntas-frecuentes/4/seguridad-vial---accidentes-de-transito/
+
+> Hawkins, I (“S.F”). Torque Pro (OBD2 / coche). Recuperado el 10 de mayo de 2021 en https://play.google.com/store/apps/details?id=org.prowl.torque&hl=es_CO&gl=US
+
+> Fuelley, LLc (“S.F”). aCar-Car Management, Mileage. Recuperado el 10 de mayo de 2021 en https://play.google.com/store/apps/details?id=com.zonewalker.acar&hl=es_CO&gl=US
+
+> Moremu. (“S.F”). MyGarage  (Gestión del coche). Recuperado el 10 de mayo de 2021 en https://play.google.com/store/apps/details?id=com.moremu.mygarage&hl=es_CO&gl=US
+
+> Márquez, R (13 de octubre de 2012). Car Controller: otra aplicación para controlar el gasto de nuestros vehículos. Recuperado el 10 de mayo de 2021 en https://www.motorpasion.com/coches-hibridos-alternativos/car-controller-otra-aplicacion-para-controlar-el-gasto-de-nuestros-vehiculos
