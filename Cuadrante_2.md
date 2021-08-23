@@ -121,4 +121,11 @@
 > Como herramienta de apoyo para las validaciones se utilizó el siguiente formulario de Google, en la se podrá encontrar el documento de Excel que este arroja con la información.
 
 
+![11](https://user-images.githubusercontent.com/89415701/130510292-e439f751-a9c0-4a7d-8091-875ffd71d1f1.PNG)
+![22](https://user-images.githubusercontent.com/89415701/130510295-79b69670-3b3e-47ba-a5e9-11e1d5fade29.PNG)
+![33](https://user-images.githubusercontent.com/89415701/130510297-d86c5cc9-cfcc-4d85-a65e-cce72ae38cf3.PNG)
+
+# Requisitos
+   ##   Requisitos Funcionales
+
 
