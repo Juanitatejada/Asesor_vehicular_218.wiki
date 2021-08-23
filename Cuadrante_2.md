@@ -29,5 +29,90 @@
 > ![cr 3](https://user-images.githubusercontent.com/89415701/130503133-6da1014b-2596-4f4c-88dc-2530138c3890.png)
 > ![cr 2](https://user-images.githubusercontent.com/89415701/130502972-bfd5dc21-a1f4-482f-a221-cba75126fce9.png)
 
+# Recolección De Información
+## Cuadro Comparativo
 
-  
+ <table>
+<tr>
+<td>Aplicaciones</td>
+<td>Descripción</td>
+<td>Ventajas</td>
+<td>Diferencias</td>
+</tr>
+<tr>
+<td> Asesor Vehicular</td>
+<td>Es una aplicación que brindara información a los ciudadanos sobre las leyes de tránsito y los cuidados de los vehículos automotores. En donde se podrán registrar los diferentes cambios que tenga el vehículo y por medio de esta información recibirás consejos para que le des un correcto manejo a tu vehículo </td>
+<td> 
+ ●Ayuda con el mantenimiento de los vehículos
+
+●Lleva control sobre las diferentes características del vehículo
+
+●Te hará saber cuándo tienes que cambiar las piezas de tu coche.
+
+●Ofrece recordatorios sobre cuando tienes que pasar la ITV o renovar la póliza de seguro.
+</td>
+<td> 
+●Ofreceremos estadísticas de consumo de combustible
+
+●Está disponible para todo vehículo automotor
+
+●Cuenta con autentificación de usuario
+</td>
+</tr>
+<tr>
+<td> MyGarage </td>
+<td> Es una aplicación para dispositivos Android que se encargará de gestionar toda la información relacionada con los mantenimientos, reparaciones, repostajes y documentación de todos y cada uno de tus coches.</td>
+<td> 
+● Ayuda con el mantenimiento de los vehículos
+
+●Te hace saber cuándo tienes que cambiar las piezas de tu coche.
+
+●Ofrece recordatorios sobre cuando tienes que pasar la ITV o renovar la póliza de seguro
+</td>
+<td> 
+●Mantiene registro de documentación del vehículo
+
+●Disponible solo para autos </td>
+</tr>
+<tr>
+<td> Car Controller </td>
+<td> Empezar a tomar consciencia de todo lo que estás invirtiendo en el coche y cómo reducir esa, en ocasiones, montaña de gastos. </td>
+<td> ●Ayuda con el mantenimiento de los vehículo</td>
+
+<td> ●ofreceremos estadísticas de consumo de combustible
+
+●Disponible solo para autos
+</td>
+</tr>
+<tr>
+<td> Torque </td>
+<td> Torque es una aplicación de escáner de diagnóstico y rendimiento de vehículos de vanguardia para su teléfono inteligente Android. La aplicación Torque es imprescindible para los adaptadores OBD2 habilitados para Bluetooth. ... Si bien Torque Lite es lo suficientemente bueno para la mayoría de los usuarios, Torque Pro es una oferta mejor que viene con un conjunto completo de características </td>
+<td> ●	Ayuda con el mantenimiento de los vehículos</td>
+<td>  ●	Cuenta con sistema en donde se puede ver en tiempo real lo que sucede con el vehículo
+
+●Disponible solo para autos
+</td>
+</tr>
+<tr>
+<td> Acar</td>
+<td> ESTÁNDAR: * Haga una copia de seguridad de sus datos en la nube de fuelly.com, sincronice sus datos en varios dispositivos y con el sitio web fuelly.com, y acceda a ellos desde cualquier lugar. </td>
+<td> ●	Lleva control sobre las diferentes características del vehículo
+
+●Ofrece recordatorios sobre cuando tienes que pasar la ITV o renovar la póliza de seguro.
+ </td>
+<td> ●	ofreceremos estadísticas de consumo de combustible
+
+●Disponible solo para autos
+
+●Cuenta con autentificación de usuario
+ </td>
+</tr>
+<td> Vehic </td>
+<td> Hace que sea más rápido y fácil encontrar tiendas de autos, repuestos y autos a la venta en cualquier parte del mundo, simplemente escribiendo el nombre del auto. Explore el contenido y reduzca su búsqueda usando la barra de búsqueda para encontrar exactamente lo que está buscando. ... Evite las tiendas de automóviles y encuentre los mejores precios de repuestos para su automóvil. </td>
+<td>●	Ayuda con el mantenimiento de los vehículos
+ </td>
+<td> ●	Cuenta con un Chat en donde puedes compartir con tus amigos en cualquier momento.
+
+●Disponible solo para autos
+
+</table>		
