@@ -116,3 +116,9 @@
 ●Disponible solo para autos
 
 </table>		
+
+# Validaciones
+> Como herramienta de apoyo para las validaciones se utilizó el siguiente formulario de Google, en la se podrá encontrar el documento de Excel que este arroja con la información.
+
+
+
