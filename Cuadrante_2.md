@@ -25,6 +25,9 @@
 # Cronograma
 > Para visualizar el cronograma por favor en la carpeta busque el archivo llamado “CRONOGRAM”, en las siguientes imágenes se muestra el responsable de cada actividad.
 
+> ![cr 1](https://user-images.githubusercontent.com/89415701/130502969-5f0eb801-9f26-47e2-8da9-88ae86f02166.png)
+> ![cr 3](https://user-images.githubusercontent.com/89415701/130503133-6da1014b-2596-4f4c-88dc-2530138c3890.png)
+> ![cr 2](https://user-images.githubusercontent.com/89415701/130502972-bfd5dc21-a1f4-482f-a221-cba75126fce9.png)
 
 
   
