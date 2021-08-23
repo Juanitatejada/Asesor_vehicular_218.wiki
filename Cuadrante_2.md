@@ -129,3 +129,7 @@
    ##   Requisitos Funcionales
 
 
+![44](https://user-images.githubusercontent.com/89415701/130510670-7f6698ca-1dcf-41ee-ab66-553282ae9e50.PNG)
+![55](https://user-images.githubusercontent.com/89415701/130510672-43f006c1-b4ce-4a81-a6d3-c81a7e70bc75.PNG)
+![66](https://user-images.githubusercontent.com/89415701/130510675-a1f463bf-d51b-4d62-87fa-b5af3860053b.PNG)
+![77](https://user-images.githubusercontent.com/89415701/130510677-a9a3213a-1c8e-4f50-9d9b-34dc09541684.PNG)
